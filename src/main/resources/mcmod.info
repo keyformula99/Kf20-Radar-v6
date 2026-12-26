@@ -1,0 +1,14 @@
+[{
+  "modid": "kf20radar",
+  "name": "KF20 Radar",
+  "description": "BedWars threat radar for PikaNetwork: scans lobby/match players, classifies threat by public FKDR stats, shows local chat + HUD alerts, and includes Copy Chat / Copy Alerts clipboard tools.",
+  "version": "${version}",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["KF20"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}]
