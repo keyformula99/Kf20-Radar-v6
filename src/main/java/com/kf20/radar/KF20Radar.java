@@ -48,6 +48,7 @@ public class KF20Radar {
         ClientRegistry.registerKeyBinding(settingsKey);
 
         MinecraftForge.EVENT_BUS.register(radar);
+        FMLCommonHandler.instance().bus().register(radar);    
         MinecraftForge.EVENT_BUS.register(new HudRenderer(config, radar));
         FMLCommonHandler.instance().bus().register(this); // key input
 
