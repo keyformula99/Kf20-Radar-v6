@@ -210,16 +210,15 @@ public class GuiRadarConfig extends GuiScreen {
     }
 
     @Override
-    public void onGuiClosed() {
-        persistAndClose();
-        super.onGuiClosed();
-    }
+public void onGuiClosed() {
+    saveFields();
+    cfg().save();
+    super.onGuiClosed();
+}
 
-    private void persistAndClose() {
-        saveFields();
-        cfg().save();
-        mc.displayGuiScreen(null);
-    }
+private void persistAndClose() {
+    mc.displayGuiScreen(null);
+}
 
     private void saveFields() {
         if (urlField != null) cfg().apiBaseUrl = urlField.getText().trim();
